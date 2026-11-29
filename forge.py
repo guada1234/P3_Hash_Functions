@@ -1,4 +1,3 @@
-# forge.py
 from sha256 import sha256, state_from_digest, padding
 
 

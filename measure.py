@@ -1,4 +1,3 @@
-
 import random
 from sha256 import sha256
 
